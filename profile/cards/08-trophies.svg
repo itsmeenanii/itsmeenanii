@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="326" viewBox="0 0 1280 326" role="img">
+  <defs>
+    <linearGradient id="spotlight-cone" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#FFD45C" stop-opacity="0.18"/><stop offset="100%" stop-color="#FFD45C" stop-opacity="0"/></linearGradient>
+    <linearGradient id="metal-gold" x1="-100%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#B87A14"/><stop offset="25%" stop-color="#FFF3B8"/><stop offset="50%" stop-color="#FFD45C"/><stop offset="75%" stop-color="#FFF3B8"/><stop offset="100%" stop-color="#B87A14"/><animate attributeName="x1" values="-100%;0%;-100%" dur="5s" repeatCount="indefinite"/><animate attributeName="x2" values="100%;200%;100%" dur="5s" repeatCount="indefinite"/></linearGradient>
+    <linearGradient id="metal-silver" x1="-100%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#76808F"/><stop offset="25%" stop-color="#FFFFFF"/><stop offset="50%" stop-color="#CFD6E0"/><stop offset="75%" stop-color="#FFFFFF"/><stop offset="100%" stop-color="#76808F"/><animate attributeName="x1" values="-100%;0%;-100%" dur="5s" repeatCount="indefinite"/><animate attributeName="x2" values="100%;200%;100%" dur="5s" repeatCount="indefinite"/></linearGradient>
+    <linearGradient id="metal-bronze" x1="-100%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#85471A"/><stop offset="25%" stop-color="#FFD1B0"/><stop offset="50%" stop-color="#E09153"/><stop offset="75%" stop-color="#FFD1B0"/><stop offset="100%" stop-color="#85471A"/><animate attributeName="x1" values="-100%;0%;-100%" dur="5s" repeatCount="indefinite"/><animate attributeName="x2" values="100%;200%;100%" dur="5s" repeatCount="indefinite"/></linearGradient>
+  </defs>
+  <style>
+    @font-face { font-family: 'Bricolage Grotesque'; font-style: normal; font-weight: 800; src: url('data:font/woff;base64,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') format('woff'); }
+    @font-face { font-family: 'Fragment Mono'; font-style: normal; font-weight: 400; src: url('data:font/woff;base64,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') format('woff'); }
+    @keyframes trophyFloat { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-6px); } }
+    .trp-f-0 { animation: trophyFloat 3.6s ease-in-out 0.00s infinite; }
+    .trp-f-1 { animation: trophyFloat 3.6s ease-in-out 0.25s infinite; }
+    .trp-f-2 { animation: trophyFloat 3.6s ease-in-out 0.50s infinite; }
+    .trp-f-3 { animation: trophyFloat 3.6s ease-in-out 0.75s infinite; }
+    .trp-f-4 { animation: trophyFloat 3.6s ease-in-out 1.00s infinite; }
+    .trp-f-5 { animation: trophyFloat 3.6s ease-in-out 1.25s infinite; }
+    .trp-f-6 { animation: trophyFloat 3.6s ease-in-out 1.50s infinite; }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } .rm-show { opacity: 1 !important; transform: none !important; } .rm-hide { opacity: 0 !important; } }
+  </style>
+  <rect x="0.5" y="0.5" width="1279" height="325" rx="18" ry="18" fill="#0F1012" stroke="#26292E" stroke-width="1"/>
+  <text x="36.0" y="42.0" font-family="'Bricolage Grotesque', sans-serif" font-weight="800" font-size="22" fill="#F3EEE6">TROPHY CABINET</text>
+  <text x="36.0" y="64.0" font-family="'Fragment Mono', sans-serif" font-weight="400" font-size="12" fill="#A29C94">7 auto-ranked 3D metal trophies · gold, silver &amp; bronze tiers</text>
+  <polygon points="96.0,76 132.0,76 172.0,234 56.0,234" fill="url(#spotlight-cone)"/>
+  <ellipse cx="114.0" cy="246.0" rx="48" ry="12" fill="#1C1E22" stroke="#26292E"/>
+  <rect x="66.0" y="228.0" width="96" height="18" fill="#16181C"/>
+  <ellipse cx="114.0" cy="228.0" rx="48" ry="11" fill="#22252B" stroke="#FFD45C" stroke-opacity="0.4"/>
+  <g class="trp-f-0">
+  <path d="M92.0 130c-13 0-16 18-4 25" fill="none" stroke="#FFD45C" stroke-width="4" stroke-linecap="round"/>
+  <path d="M136.0 130c13 0 16 18 4 25" fill="none" stroke="#FFD45C" stroke-width="4" stroke-linecap="round"/>
+  <rect x="108.0" y="170" width="12" height="22" fill="url(#metal-gold)"/>
+  <polygon points="94.0,204 134.0,204 128.0,192 100.0,192" fill="url(#metal-gold)" stroke="#B87A14" stroke-width="0.8"/>
+  <path d="M90.0 122h48l-6 36c-2 10-9 16-18 16s-16-6-18-16z" fill="url(#metal-gold)" stroke="#B87A14" stroke-width="1"/>
+  <ellipse cx="114.0" cy="122" rx="24" ry="6" fill="#FFD45C" stroke="#B87A14" stroke-width="0.8"/>
+  <text x="114.0" y="155.0" font-family="'Bricolage Grotesque', sans-serif" font-weight="800" font-size="22" fill="#1E170D" text-anchor="middle">S</text>
+  </g>
+  <text x="114.0" y="266.0" font-family="'Fragment Mono', sans-serif" font-weight="400" font-size="11" fill="#F3EEE6" text-anchor="middle">COMMITS</text>
+  <text x="114.0" y="284.0" font-family="'Fragment Mono', sans-serif" font-weight="400" font-size="10.5" fill="#FFD45C" text-anchor="middle">386 · gold</text>
+  <rect x="66.0" y="294" width="96.0" height="6" rx="3" fill="#1C1E22"/>
+  <rect x="66.0" y="294" width="96.0" height="6" rx="3" fill="#FFD45C"/>
+  <polygon points="271.0,76 307.0,76 347.0,234 231.0,234" fill="url(#spotlight-cone)"/>
+  <ellipse cx="289.0" cy="246.0" rx="48" ry="12" fill="#1C1E22" stroke="#26292E"/>
+  <rect x="241.0" y="228.0" width="96" height="18" fill="#16181C"/>
+  <ellipse cx="289.0" cy="228.0" rx="48" ry="11" fill="#22252B" stroke="#CFD6E0" stroke-opacity="0.4"/>
+  <g class="trp-f-1">
+  <path d="M267.0 130c-13 0-16 18-4 25" fill="none" stroke="#CFD6E0" stroke-width="4" stroke-linecap="round"/>
+  <path d="M311.0 130c13 0 16 18 4 25" fill="none" stroke="#CFD6E0" stroke-width="4" stroke-linecap="round"/>
+  <rect x="283.0" y="170" width="12" height="22" fill="url(#metal-silver)"/>
+  <polygon points="269.0,204 309.0,204 303.0,192 275.0,192" fill="url(#metal-silver)" stroke="#76808F" stroke-width="0.8"/>
+  <path d="M265.0 122h48l-6 36c-2 10-9 16-18 16s-16-6-18-16z" fill="url(#metal-silver)" stroke="#76808F" stroke-width="1"/>
+  <ellipse cx="289.0" cy="122" rx="24" ry="6" fill="#CFD6E0" stroke="#76808F" stroke-width="0.8"/>
+  <text x="289.0" y="155.0" font-family="'Bricolage Grotesque', sans-serif" font-weight="800" font-size="22" fill="#1E170D" text-anchor="middle">A</text>
+  </g>
+  <text x="289.0" y="266.0" font-family="'Fragment Mono', sans-serif" font-weight="400" font-size="11" fill="#F3EEE6" text-anchor="middle">STARS</text>
+  <text x="289.0" y="284.0" font-family="'Fragment Mono', sans-serif" font-weight="400" font-size="10.5" fill="#CFD6E0" text-anchor="middle">42 · silver</text>
+  <rect x="241.0" y="294" width="96.0" height="6" rx="3" fill="#1C1E22"/>
+  <rect x="241.0" y="294" width="89.6" height="6" rx="3" fill="#CFD6E0"/>
+  <polygon points="446.0,76 482.0,76 522.0,234 406.0,234" fill="url(#spotlight-cone)"/>
+  <ellipse cx="464.0" cy="246.0" rx="48" ry="12" fill="#1C1E22" stroke="#26292E"/>
+  <rect x="416.0" y="228.0" width="96" height="18" fill="#16181C"/>
+  <ellipse cx="464.0" cy="228.0" rx="48" ry="11" fill="#22252B" stroke="#FFD45C" stroke-opacity="0.4"/>
+  <g class="trp-f-2">
+  <path d="M442.0 130c-13 0-16 18-4 25" fill="none" stroke="#FFD45C" stroke-width="4" stroke-linecap="round"/>
+  <path d="M486.0 130c13 0 16 18 4 25" fill="none" stroke="#FFD45C" stroke-width="4" stroke-linecap="round"/>
+  <rect x="458.0" y="170" width="12" height="22" fill="url(#metal-gold)"/>
+  <polygon points="444.0,204 484.0,204 478.0,192 450.0,192" fill="url(#metal-gold)" stroke="#B87A14" stroke-width="0.8"/>
+  <path d="M440.0 122h48l-6 36c-2 10-9 16-18 16s-16-6-18-16z" fill="url(#metal-gold)" stroke="#B87A14" stroke-width="1"/>
+  <ellipse cx="464.0" cy="122" rx="24" ry="6" fill="#FFD45C" stroke="#B87A14" stroke-width="0.8"/>
+  <text x="464.0" y="155.0" font-family="'Bricolage Grotesque', sans-serif" font-weight="800" font-size="22" fill="#1E170D" text-anchor="middle">S</text>
+  </g>
+  <text x="464.0" y="266.0" font-family="'Fragment Mono', sans-serif" font-weight="400" font-size="11" fill="#F3EEE6" text-anchor="middle">PRS</text>
+  <text x="464.0" y="284.0" font-family="'Fragment Mono', sans-serif" font-weight="400" font-size="10.5" fill="#FFD45C" text-anchor="middle">29 · gold</text>
+  <rect x="416.0" y="294" width="96.0" height="6" rx="3" fill="#1C1E22"/>
+  <rect x="416.0" y="294" width="96.0" height="6" rx="3" fill="#FFD45C"/>
+  <polygon points="621.0,76 657.0,76 697.0,234 581.0,234" fill="url(#spotlight-cone)"/>
+  <ellipse cx="639.0" cy="246.0" rx="48" ry="12" fill="#1C1E22" stroke="#26292E"/>
+  <rect x="591.0" y="228.0" width="96" height="18" fill="#16181C"/>
+  <ellipse cx="639.0" cy="228.0" rx="48" ry="11" fill="#22252B" stroke="#CFD6E0" stroke-opacity="0.4"/>
+  <g class="trp-f-3">
+  <path d="M617.0 130c-13 0-16 18-4 25" fill="none" stroke="#CFD6E0" stroke-width="4" stroke-linecap="round"/>
+  <path d="M661.0 130c13 0 16 18 4 25" fill="none" stroke="#CFD6E0" stroke-width="4" stroke-linecap="round"/>
+  <rect x="633.0" y="170" width="12" height="22" fill="url(#metal-silver)"/>
+  <polygon points="619.0,204 659.0,204 653.0,192 625.0,192" fill="url(#metal-silver)" stroke="#76808F" stroke-width="0.8"/>
+  <path d="M615.0 122h48l-6 36c-2 10-9 16-18 16s-16-6-18-16z" fill="url(#metal-silver)" stroke="#76808F" stroke-width="1"/>
+  <ellipse cx="639.0" cy="122" rx="24" ry="6" fill="#CFD6E0" stroke="#76808F" stroke-width="0.8"/>
+  <text x="639.0" y="155.0" font-family="'Bricolage Grotesque', sans-serif" font-weight="800" font-size="22" fill="#1E170D" text-anchor="middle">A</text>
+  </g>
+  <text x="639.0" y="266.0" font-family="'Fragment Mono', sans-serif" font-weight="400" font-size="11" fill="#F3EEE6" text-anchor="middle">REPOS</text>
+  <text x="639.0" y="284.0" font-family="'Fragment Mono', sans-serif" font-weight="400" font-size="10.5" fill="#CFD6E0" text-anchor="middle">14 · silver</text>
+  <rect x="591.0" y="294" width="96.0" height="6" rx="3" fill="#1C1E22"/>
+  <rect x="591.0" y="294" width="89.6" height="6" rx="3" fill="#CFD6E0"/>
+  <polygon points="796.0,76 832.0,76 872.0,234 756.0,234" fill="url(#spotlight-cone)"/>
+  <ellipse cx="814.0" cy="246.0" rx="48" ry="12" fill="#1C1E22" stroke="#26292E"/>
+  <rect x="766.0" y="228.0" width="96" height="18" fill="#16181C"/>
+  <ellipse cx="814.0" cy="228.0" rx="48" ry="11" fill="#22252B" stroke="#CFD6E0" stroke-opacity="0.4"/>
+  <g class="trp-f-4">
+  <path d="M792.0 130c-13 0-16 18-4 25" fill="none" stroke="#CFD6E0" stroke-width="4" stroke-linecap="round"/>
+  <path d="M836.0 130c13 0 16 18 4 25" fill="none" stroke="#CFD6E0" stroke-width="4" stroke-linecap="round"/>
+  <rect x="808.0" y="170" width="12" height="22" fill="url(#metal-silver)"/>
+  <polygon points="794.0,204 834.0,204 828.0,192 800.0,192" fill="url(#metal-silver)" stroke="#76808F" stroke-width="0.8"/>
+  <path d="M790.0 122h48l-6 36c-2 10-9 16-18 16s-16-6-18-16z" fill="url(#metal-silver)" stroke="#76808F" stroke-width="1"/>
+  <ellipse cx="814.0" cy="122" rx="24" ry="6" fill="#CFD6E0" stroke="#76808F" stroke-width="0.8"/>
+  <text x="814.0" y="155.0" font-family="'Bricolage Grotesque', sans-serif" font-weight="800" font-size="22" fill="#1E170D" text-anchor="middle">A</text>
+  </g>
+  <text x="814.0" y="266.0" font-family="'Fragment Mono', sans-serif" font-weight="400" font-size="11" fill="#F3EEE6" text-anchor="middle">FOLLOWERS</text>
+  <text x="814.0" y="284.0" font-family="'Fragment Mono', sans-serif" font-weight="400" font-size="10.5" fill="#CFD6E0" text-anchor="middle">18 · silver</text>
+  <rect x="766.0" y="294" width="96.0" height="6" rx="3" fill="#1C1E22"/>
+  <rect x="766.0" y="294" width="69.1" height="6" rx="3" fill="#CFD6E0"/>
+  <polygon points="971.0,76 1007.0,76 1047.0,234 931.0,234" fill="url(#spotlight-cone)"/>
+  <ellipse cx="989.0" cy="246.0" rx="48" ry="12" fill="#1C1E22" stroke="#26292E"/>
+  <rect x="941.0" y="228.0" width="96" height="18" fill="#16181C"/>
+  <ellipse cx="989.0" cy="228.0" rx="48" ry="11" fill="#22252B" stroke="#E09153" stroke-opacity="0.4"/>
+  <g class="trp-f-5">
+  <path d="M967.0 130c-13 0-16 18-4 25" fill="none" stroke="#E09153" stroke-width="4" stroke-linecap="round"/>
+  <path d="M1011.0 130c13 0 16 18 4 25" fill="none" stroke="#E09153" stroke-width="4" stroke-linecap="round"/>
+  <rect x="983.0" y="170" width="12" height="22" fill="url(#metal-bronze)"/>
+  <polygon points="969.0,204 1009.0,204 1003.0,192 975.0,192" fill="url(#metal-bronze)" stroke="#85471A" stroke-width="0.8"/>
+  <path d="M965.0 122h48l-6 36c-2 10-9 16-18 16s-16-6-18-16z" fill="url(#metal-bronze)" stroke="#85471A" stroke-width="1"/>
+  <ellipse cx="989.0" cy="122" rx="24" ry="6" fill="#E09153" stroke="#85471A" stroke-width="0.8"/>
+  <text x="989.0" y="155.0" font-family="'Bricolage Grotesque', sans-serif" font-weight="800" font-size="22" fill="#1E170D" text-anchor="middle">B</text>
+  </g>
+  <text x="989.0" y="266.0" font-family="'Fragment Mono', sans-serif" font-weight="400" font-size="11" fill="#F3EEE6" text-anchor="middle">ISSUES</text>
+  <text x="989.0" y="284.0" font-family="'Fragment Mono', sans-serif" font-weight="400" font-size="10.5" fill="#E09153" text-anchor="middle">17 · bronze</text>
+  <rect x="941.0" y="294" width="96.0" height="6" rx="3" fill="#1C1E22"/>
+  <rect x="941.0" y="294" width="90.7" height="6" rx="3" fill="#E09153"/>
+  <polygon points="1146.0,76 1182.0,76 1222.0,234 1106.0,234" fill="url(#spotlight-cone)"/>
+  <ellipse cx="1164.0" cy="246.0" rx="48" ry="12" fill="#1C1E22" stroke="#26292E"/>
+  <rect x="1116.0" y="228.0" width="96" height="18" fill="#16181C"/>
+  <ellipse cx="1164.0" cy="228.0" rx="48" ry="11" fill="#22252B" stroke="#CFD6E0" stroke-opacity="0.4"/>
+  <g class="trp-f-6">
+  <path d="M1142.0 130c-13 0-16 18-4 25" fill="none" stroke="#CFD6E0" stroke-width="4" stroke-linecap="round"/>
+  <path d="M1186.0 130c13 0 16 18 4 25" fill="none" stroke="#CFD6E0" stroke-width="4" stroke-linecap="round"/>
+  <rect x="1158.0" y="170" width="12" height="22" fill="url(#metal-silver)"/>
+  <polygon points="1144.0,204 1184.0,204 1178.0,192 1150.0,192" fill="url(#metal-silver)" stroke="#76808F" stroke-width="0.8"/>
+  <path d="M1140.0 122h48l-6 36c-2 10-9 16-18 16s-16-6-18-16z" fill="url(#metal-silver)" stroke="#76808F" stroke-width="1"/>
+  <ellipse cx="1164.0" cy="122" rx="24" ry="6" fill="#CFD6E0" stroke="#76808F" stroke-width="0.8"/>
+  <text x="1164.0" y="155.0" font-family="'Bricolage Grotesque', sans-serif" font-weight="800" font-size="22" fill="#1E170D" text-anchor="middle">A</text>
+  </g>
+  <text x="1164.0" y="266.0" font-family="'Fragment Mono', sans-serif" font-weight="400" font-size="11" fill="#F3EEE6" text-anchor="middle">YEARS</text>
+  <text x="1164.0" y="284.0" font-family="'Fragment Mono', sans-serif" font-weight="400" font-size="10.5" fill="#CFD6E0" text-anchor="middle">2 · silver</text>
+  <rect x="1116.0" y="294" width="96.0" height="6" rx="3" fill="#1C1E22"/>
+  <rect x="1116.0" y="294" width="64.0" height="6" rx="3" fill="#CFD6E0"/>
+</svg>

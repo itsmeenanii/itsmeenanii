@@ -1,0 +1,166 @@
+{
+  "name": "Naresh Kumar",
+  "full_name": "Vempadapu Naresh Kumar",
+  "username": "nareshkumarv1122",
+  "status": "open to SWE roles",
+  "roles": [
+    "AI & Python Developer",
+    "CSE Final-Year Engineer",
+    "Full-Stack & ML Builder",
+    "Data & Analytics Enthusiast"
+  ],
+  "college": "Miracle Educational Society Group Of Institutions (2023-2027)",
+  "location": "Vizianagaram, India",
+  "learning": "ML Workflows, Full-Stack Systems & Cloud Computing",
+  "chat_bubbles": [
+    { "side": "left", "text": "Hey Naresh! What are you currently studying?" },
+    { "side": "right", "text": "Final-year B.Tech CSE at Miracle (8.22 GPA), graduating 2027!" },
+    { "side": "left", "text": "What did you build during your recent internships?" },
+    { "side": "right", "text": "CineMatch hybrid recommender at Art Genesys + Java full-stack apps at GIT." },
+    { "side": "left", "text": "Favourite shipped project so far?" },
+    { "side": "right", "text": "AI Fraud Detection System (GPT-4o-mini + OCR) & Education Analytics!" },
+    { "side": "left", "text": "Outside code, what keeps you busy?" },
+    { "side": "right", "text": "Leading a 10-member Skill Bee & Anchors team + Citizen Hack 2025." }
+  ],
+  "header_orbit_icons": [
+    "python",
+    "openjdk",
+    "streamlit",
+    "pandas",
+    "mysql",
+    "sqlite",
+    "git",
+    "github"
+  ],
+  "tech_rings": [
+    {
+      "title": "CORE & LANGUAGES",
+      "color": "#FF8A3D",
+      "items": [
+        "python", "openjdk", "c", "cplusplus", "javascript", "typescript",
+        "html5", "css", "mysql", "gnubash", "git", "linux"
+      ]
+    },
+    {
+      "title": "AI, ML & DATA",
+      "color": "#FFD45C",
+      "items": [
+        "pandas", "numpy", "scikitlearn", "pytorch", "tensorflow", "keras",
+        "opencv", "jupyter", "streamlit", "huggingface", "langchain", "ollama"
+      ]
+    },
+    {
+      "title": "WEB, DB & CLOUD",
+      "color": "#8FD694",
+      "items": [
+        "fastapi", "flask", "django", "springboot", "react", "nodedotjs",
+        "sqlite", "postgresql", "mongodb", "docker", "github", "googlecloud"
+      ]
+    }
+  ],
+  "competitive_programming": [
+    {
+      "platform": "LeetCode",
+      "icon": "leetcode",
+      "handle": "@nareshkumarv1122",
+      "url": "https://leetcode.com/u/nareshkumarv1122",
+      "color": "tangerine",
+      "metric_label": "PROBLEMS SOLVED (SAMPLE)",
+      "metric_value": "145",
+      "sub_left": "Easy 72 · Med 58 · Hard 15",
+      "sub_right": "Target 250",
+      "progress": 58
+    },
+    {
+      "platform": "CodeChef",
+      "icon": "codechef",
+      "handle": "@nareshkumarv1122",
+      "url": "https://www.codechef.com/users/nareshkumarv1122",
+      "color": "blush",
+      "metric_label": "CONTEST RATING (SAMPLE)",
+      "metric_value": "1512",
+      "sub_left": "2 Star · Div 3",
+      "sub_right": "Target 1800",
+      "progress": 64
+    },
+    {
+      "platform": "GeeksforGeeks",
+      "icon": "geeksforgeeks",
+      "handle": "@nareshkumarv1122",
+      "url": "https://www.geeksforgeeks.org/user/nareshkumarv1122",
+      "color": "sage",
+      "metric_label": "CODING SCORE (SAMPLE)",
+      "metric_value": "420",
+      "sub_left": "120+ DSA Problems",
+      "sub_right": "Target 600",
+      "progress": 70
+    },
+    {
+      "platform": "HackerRank",
+      "icon": "hackerrank",
+      "handle": "@nareshkumarv1122",
+      "url": "https://www.hackerrank.com/profile/nareshkumarv1122",
+      "color": "butter",
+      "metric_label": "SKILL BADGES (SAMPLE)",
+      "metric_value": "5★",
+      "sub_left": "Python · Java · SQL",
+      "sub_right": "Gold Tier",
+      "progress": 82
+    }
+  ],
+  "projects": [
+    {
+      "name": "ai-fraud-detection",
+      "title": "AI Fraud Detection System",
+      "visibility": "Public",
+      "color": "tangerine",
+      "description": "Classifies text, .eml emails & OCR images as Legit, Spam or Fraud via GPT-4o-mini with live analytics.",
+      "language": "Python",
+      "lang_color": "#3776AB",
+      "tech": ["python", "streamlit", "openai", "sqlite"],
+      "url": "https://github.com/nareshkumarv1122/ai-fraud-detection"
+    },
+    {
+      "name": "education-analytics-dashboard",
+      "title": "Parent-Child Analytics",
+      "visibility": "Public",
+      "color": "blush",
+      "description": "Multi-child screen time analytics with Linear Regression 7-day trend forecasting & weekly alerts.",
+      "language": "Python",
+      "lang_color": "#3776AB",
+      "tech": ["python", "streamlit", "scikitlearn", "sqlite"],
+      "url": "https://github.com/nareshkumarv1122/education-analytics-dashboard"
+    },
+    {
+      "name": "cinematch-recommender",
+      "title": "CineMatch Recommender",
+      "visibility": "Public",
+      "color": "sage",
+      "description": "Hybrid movie recommender engine blending collaborative & content-based filtering built at Art Genesys.",
+      "language": "Python",
+      "lang_color": "#3776AB",
+      "tech": ["python", "pandas", "numpy", "jupyter"],
+      "url": "https://github.com/nareshkumarv1122/cinematch-recommender"
+    },
+    {
+      "name": "school-management-system",
+      "title": "School Management System",
+      "visibility": "Public",
+      "color": "butter",
+      "description": "2nd Place Mini Project Competition winner streamlining student records, attendance & campus workflows.",
+      "language": "Java",
+      "lang_color": "#E76F00",
+      "tech": ["openjdk", "mysql", "html5", "css"],
+      "url": "https://github.com/nareshkumarv1122/school-management-system"
+    }
+  ],
+  "links": [
+    { "label": "GitHub", "icon": "github", "accent": "#F3EEE6", "url": "https://github.com/nareshkumarv1122" },
+    { "label": "LinkedIn", "icon": "linkedin", "accent": "#FF8A3D", "url": "https://www.linkedin.com/in/nareshkumarv1122" },
+    { "label": "Email", "icon": "gmail", "accent": "#FF9EB1", "url": "mailto:nareshkumarv1122@gmail.com" },
+    { "label": "LeetCode", "icon": "leetcode", "accent": "#FFD45C", "url": "https://leetcode.com/u/nareshkumarv1122" },
+    { "label": "CodeChef", "icon": "codechef", "accent": "#FF8A3D", "url": "https://www.codechef.com/users/nareshkumarv1122" },
+    { "label": "GFG", "icon": "geeksforgeeks", "accent": "#8FD694", "url": "https://www.geeksforgeeks.org/user/nareshkumarv1122" },
+    { "label": "HackerRank", "icon": "hackerrank", "accent": "#8FD694", "url": "https://www.hackerrank.com/profile/nareshkumarv1122" }
+  ]
+}

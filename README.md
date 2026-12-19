@@ -1,108 +1,94 @@
-# 👋 Hi, I'm Vempadapu Naresh Kumar!
+<div align="center">
 
-### Final-year Computer Science Engineering student | Aspiring Software Engineer
+<img src="profile/cards/01-header.svg" width="100%" alt="Naresh Kumar Header" />
 
----
+<br/>
 
-## 🌐 Connect with Me
-[![LinkedIn Badge](https://img.shields.io/badge/-LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vempadapu-naresh-kumar)
-[![GitHub Badge](https://img.shields.io/badge/-GitHub-000000?style=flat&logo=github&logoColor=white)](https://github.com/itsmeenanii)
-[![Email Badge](https://img.shields.io/badge/-Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:vempadapu.naresh@example.com)
+<a href="https://github.com/nareshkumarv1122">
+  <img src="https://komarev.com/ghpvc/?username=nareshkumarv1122&color=FF8A3D&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
+</a>
 
----
+<br/><br/>
 
-## 🛠️ Tech Toolbox
-![Python](https://img.shields.io/badge/-Python-black?style=flat&logo=python)
-![C](https://img.shields.io/badge/-C-black?style=flat&logo=c)
-![Java](https://img.shields.io/badge/-Java-black?style=flat&logo=java)
-![HTML](https://img.shields.io/badge/-HTML-e34f26?style=flat&logo=html5)
-![CSS](https://img.shields.io/badge/-CSS-1572B6?style=flat&logo=css3)
-![OOP](https://img.shields.io/badge/-OOP-black?style=flat&logo=java)
-![DS](https://img.shields.io/badge/-Data%20Structures-black?style=flat&logo=algorithm)
-![DBMS](https://img.shields.io/badge/-DBMS-black?style=flat&logo=mysql)
-![SQL](https://img.shields.io/badge/-SQL-black?style=flat&logo=postgresql)
-![VS Code](https://img.shields.io/badge/-VS%20Code-007ACC?style=flat&logo=visual-studio-code)
-![Streamlit](https://img.shields.io/badge/-Streamlit-black?style=flat&logo=streamlit)
+<img src="profile/cards/02-about-chat.svg" width="100%" alt="About Naresh Kumar Chat" />
 
----
+<br/>
 
-## 🎓 Education
-**Miracle Educational Society Group Of Institutions, Vizianagaram**
-- Degree: Bachelor of Technology in Computer Science Engineering
-- CGPA: 8.26
-- Status: Final-year Student
+<img src="profile/cards/03-tech-stack.svg" width="100%" alt="Tech Stack 3D Rings" />
 
----
+<br/>
 
-## 💡 Projects
+<img src="profile/cards/04a-stats.svg" width="49%" alt="GitHub Stats" />
+<img src="profile/cards/04b-languages.svg" width="49%" alt="Most Used Languages" />
 
-### 📊 Parent-Child Education Analytics Dashboard
-A comprehensive dashboard developed using Python, Streamlit, and SQLite3 that leverages linear regression for educational analytics.
-- **Tech Stack**: Python, Streamlit, SQLite3, Machine Learning
-- **Features**: Data visualization, predictive analytics, performance tracking
+<br/>
 
-### 🔍 AI Fraud Detection System
-An intelligent fraud detection system developed with Python and Streamlit, utilizing Tesseract OCR and OpenAI API for efficient document analysis.
-- **Tech Stack**: Python, Streamlit, OpenAI API, Tesseract OCR, SQLite3
-- **Features**: Document scanning, AI-powered fraud detection, secure storage
+<img src="profile/cards/05-streak.svg" width="100%" alt="Contribution Streak" />
 
----
+<br/>
 
-## 📈 Internships
+<img src="profile/cards/06-tetris.svg" width="100%" alt="Contribution Tetris" />
 
-### 🤖 AI with Python Intern
-**Skill Development Institute, Visakhapatnam**
-- Developed AI solutions using Python
-- Worked on machine learning projects and algorithms
+<br/>
 
-### ☕ Java & Full Stack Intern
-**GIT Institution of Advanced Technologies**
-- Gained hands-on experience in Java development
-- Learned full-stack web development concepts and practices
+<img src="profile/cards/07-activity-ribbon.svg" width="100%" alt="60-Day Contribution Activity" />
 
----
+<br/>
 
-## 🏆 Achievements
-- 🎖️ Member of Institution's Innovation Council
-- 🥈 2nd Place in Mini Project Competition
-- 🎯 Active Hackathon Participant
-- 📚 Continuous learner and tech enthusiast
+<img src="profile/cards/08-trophies.svg" width="100%" alt="Trophy Cabinet" />
 
----
+<br/>
 
-## 📜 Certifications
-- ✅ **NPTEL**: HCI (Elite+Gold), Cloud Computing, DBMS
-- ✅ **edX**: Python Programming
-- 📖 Continuous upskilling through online platforms
+<img src="profile/cards/09-achievements.svg" width="100%" alt="GitHub Achievements" />
 
----
+<br/>
 
-## 📊 GitHub Stats
-![Your GitHub Stats](https://github-readme-stats.vercel.app/api?username=itsmeenanii&show_icons=true&theme=github_dark)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=itsmeenanii&theme=github_dark)
-![Visitor Count](https://komarev.com/ghpvc/?username=itsmeenanii&color=blueviolet&style=flat-square)
+<a href="https://leetcode.com/u/nareshkumarv1122">
+  <img src="profile/cards/10a-leetcode.svg" width="49%" alt="LeetCode Stats" />
+</a>
+<a href="https://www.codechef.com/users/nareshkumarv1122">
+  <img src="profile/cards/10b-codechef.svg" width="49%" alt="CodeChef Stats" />
+</a>
 
----
+<br/>
 
-## 🚀 What I'm Currently Exploring
-- 🔬 Advanced Machine Learning & Deep Learning
-- 🏗️ System Design & Scalable Architectures
-- ☁️ Cloud Computing Technologies
-- 🌐 Full-Stack Web Development
+<a href="https://www.geeksforgeeks.org/user/nareshkumarv1122">
+  <img src="profile/cards/10c-geeksforgeeks.svg" width="49%" alt="GeeksforGeeks Stats" />
+</a>
+<a href="https://www.hackerrank.com/profile/nareshkumarv1122">
+  <img src="profile/cards/10d-hackerrank.svg" width="49%" alt="HackerRank Stats" />
+</a>
 
----
+<br/>
 
-## 💬 Let's Connect!
-I'm always interested in collaborating on exciting projects, learning new technologies, and connecting with fellow developers and tech enthusiasts. Feel free to reach out!
+<a href="https://github.com/nareshkumarv1122/ai-fraud-detection">
+  <img src="profile/cards/11a-project-1.svg" width="49%" alt="AI Fraud Detection System" />
+</a>
+<a href="https://github.com/nareshkumarv1122/education-analytics-dashboard">
+  <img src="profile/cards/11b-project-2.svg" width="49%" alt="Parent-Child Education Analytics" />
+</a>
 
-⭐ **If you find my work interesting, feel free to star my repositories! Let's connect and innovate together!** 🌟
+<br/>
 
----
+<a href="https://github.com/nareshkumarv1122/cinematch-recommender">
+  <img src="profile/cards/11c-project-3.svg" width="49%" alt="CineMatch Recommender" />
+</a>
+<a href="https://github.com/nareshkumarv1122/school-management-system">
+  <img src="profile/cards/11d-project-4.svg" width="49%" alt="School Management System" />
+</a>
 
-<p align="center">
-  <img src="https://img.shields.io/github/followers/itsmeenanii?style=social" alt="GitHub Followers" />
-</p>
+<br/><br/>
 
-<p align="center">
-  Made with ❤️ by <a href="https://github.com/itsmeenanii">Vempadapu Naresh Kumar</a>
-</p>
+<a href="https://github.com/nareshkumarv1122"><img src="profile/cards/12a-link-github.svg" width="13.4%" alt="GitHub" /></a>
+<a href="https://www.linkedin.com/in/nareshkumarv1122"><img src="profile/cards/12b-link-linkedin.svg" width="13.4%" alt="LinkedIn" /></a>
+<a href="mailto:nareshkumarv1122@gmail.com"><img src="profile/cards/12c-link-gmail.svg" width="13.4%" alt="Email" /></a>
+<a href="https://leetcode.com/u/nareshkumarv1122"><img src="profile/cards/12d-link-leetcode.svg" width="13.4%" alt="LeetCode" /></a>
+<a href="https://www.codechef.com/users/nareshkumarv1122"><img src="profile/cards/12e-link-codechef.svg" width="13.4%" alt="CodeChef" /></a>
+<a href="https://www.geeksforgeeks.org/user/nareshkumarv1122"><img src="profile/cards/12f-link-geeksforgeeks.svg" width="13.4%" alt="GeeksforGeeks" /></a>
+<a href="https://www.hackerrank.com/profile/nareshkumarv1122"><img src="profile/cards/12g-link-hackerrank.svg" width="13.4%" alt="HackerRank" /></a>
+
+<br/><br/>
+
+<img src="profile/cards/13-footer.svg" width="100%" alt="Footer" />
+
+</div>
